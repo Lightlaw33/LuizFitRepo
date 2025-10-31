@@ -38,6 +38,13 @@ public class ClassePessoa {
 		this.idade = idade;
 	}
 	
+	//ClassePessoa
+	public void mostrarInformacoes(){
+		System.out.println(id);
+		System.out.println(nome);
+		System.out.println(idade);
+	}
+	
 	
 	
 	
